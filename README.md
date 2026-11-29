@@ -248,14 +248,3 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👩‍💻 Author
-
-**Shravani Suryawanshi**
-- GitHub: [@AlgoFlora](https://github.com/AlgoFlora)
-- LinkedIn: [Shravani Suryawanshi](https://www.linkedin.com/in/shravani-suryavanshi-ba7268305)
