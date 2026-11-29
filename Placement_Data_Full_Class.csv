@@ -1,0 +1,216 @@
+sl_no,gender,ssc_p,ssc_b,hsc_p,hsc_b,hsc_s,degree_p,degree_t,workex,etest_p,specialisation,mba_p,status,salary,company_type,job_role
+1,F,53.74,Central,61.07,Central,Commerce,61.49,Comm&Mgmt,No,75.52,Mkt&HR,54.0,Not Placed,,,
+2,M,67.31,Others,70.98,Central,Commerce,65.58,Sci&Tech,No,72.85,Mkt&HR,53.17,Placed,259000.0,Startup,HR / Operations
+3,F,62.16,Others,48.78,Central,Commerce,58.5,Sci&Tech,Yes,71.58,Mkt&HR,65.39,Placed,200000.0,Startup,Development
+4,F,63.72,Others,73.01,Others,Commerce,69.19,Comm&Mgmt,No,80.74,Mkt&Fin,51.0,Placed,252000.0,MNC / Service-based,Finance / Consulting
+5,M,77.03,Others,60.07,Others,Commerce,76.12,Comm&Mgmt,No,59.67,Mkt&HR,63.23,Placed,301000.0,MNC / Service-based,HR / Operations
+6,F,72.38,Others,78.63,Others,Science,65.46,Comm&Mgmt,No,92.63,Mkt&HR,59.13,Placed,254000.0,Product-based,Marketing / Sales
+7,F,80.37,Others,39.66,Others,Commerce,64.62,Sci&Tech,No,88.96,Mkt&HR,69.85,Placed,266000.0,Product-based,Development
+8,F,65.45,Central,57.35,Central,Arts,58.2,Comm&Mgmt,No,66.78,Mkt&Fin,59.04,Not Placed,,,
+9,M,60.04,Central,47.45,Central,Commerce,64.39,Sci&Tech,No,77.77,Mkt&HR,65.96,Placed,231000.0,MNC / Service-based,Development
+10,M,64.76,Others,56.91,Central,Commerce,54.85,Comm&Mgmt,Yes,56.77,Mkt&HR,59.62,Placed,352000.0,Startup,HR / Operations
+11,M,69.42,Central,68.72,Others,Science,59.61,Sci&Tech,No,96.67,Mkt&Fin,62.68,Placed,419000.0,Startup,Data / Analytics
+12,F,68.77,Central,64.03,Others,Science,67.59,Comm&Mgmt,Yes,93.34,Mkt&HR,66.42,Placed,248000.0,Product-based,Finance / Consulting
+13,M,56.16,Central,63.21,Central,Commerce,75.23,Comm&Mgmt,No,94.25,Mkt&HR,59.22,Placed,334000.0,MNC / Service-based,QA / Testing
+14,F,67.9,Others,64.25,Others,Commerce,85.66,Sci&Tech,No,65.94,Mkt&Fin,67.98,Placed,268000.0,Product-based,Development
+15,M,69.28,Central,68.24,Others,Commerce,61.89,Comm&Mgmt,Yes,58.12,Mkt&HR,56.04,Placed,323000.0,MNC / Service-based,HR / Operations
+16,M,90.0,Others,54.91,Others,Science,76.05,Comm&Mgmt,No,60.17,Mkt&HR,63.77,Placed,431000.0,Product-based,Finance / Consulting
+17,M,85.77,Central,73.78,Others,Commerce,67.71,Others,Yes,54.32,Mkt&HR,67.54,Placed,336000.0,Product-based,HR / Operations
+18,M,58.47,Central,73.29,Central,Commerce,64.94,Others,Yes,55.77,Mkt&Fin,65.96,Placed,200000.0,Startup,Data / Analytics
+19,F,64.13,Central,70.24,Central,Commerce,69.03,Sci&Tech,Yes,53.42,Mkt&HR,73.5,Placed,331000.0,MNC / Service-based,Development
+20,M,52.37,Central,72.12,Others,Commerce,66.43,Comm&Mgmt,No,97.51,Mkt&HR,57.42,Not Placed,,,
+21,F,61.09,Others,69.26,Others,Arts,66.77,Sci&Tech,Yes,53.55,Mkt&Fin,53.73,Placed,270000.0,Startup,QA / Testing
+22,M,70.16,Central,88.39,Central,Science,63.14,Sci&Tech,No,56.36,Mkt&HR,56.03,Not Placed,,,
+23,F,79.06,Central,65.04,Central,Commerce,56.21,Comm&Mgmt,Yes,89.71,Mkt&Fin,65.96,Placed,228000.0,Product-based,Development
+24,F,59.71,Others,62.62,Others,Commerce,55.19,Comm&Mgmt,No,77.85,Mkt&Fin,64.99,Not Placed,,,
+25,F,60.46,Others,57.71,Others,Commerce,70.57,Sci&Tech,No,87.17,Mkt&HR,62.61,Not Placed,,,
+26,M,45.53,Central,54.65,Central,Commerce,64.06,Comm&Mgmt,No,80.28,Mkt&Fin,55.26,Placed,200000.0,Startup,QA / Testing
+27,M,65.37,Others,52.31,Others,Science,61.83,Sci&Tech,No,92.34,Mkt&Fin,66.6,Not Placed,,,
+28,M,56.38,Others,56.22,Central,Science,66.06,Others,No,80.65,Mkt&Fin,54.65,Not Placed,,,
+29,M,61.71,Central,65.22,Central,Science,71.56,Sci&Tech,No,75.06,Mkt&HR,68.95,Not Placed,,,
+30,F,58.23,Others,69.68,Others,Arts,67.26,Comm&Mgmt,No,84.21,Mkt&Fin,78.0,Not Placed,,,
+31,F,66.06,Others,66.56,Central,Arts,61.41,Comm&Mgmt,No,71.47,Mkt&HR,64.2,Placed,200000.0,MNC / Service-based,HR / Operations
+32,F,49.42,Others,57.58,Others,Arts,74.58,Comm&Mgmt,No,66.61,Mkt&HR,65.5,Not Placed,,,
+33,M,52.33,Central,75.9,Central,Commerce,77.05,Comm&Mgmt,No,72.45,Mkt&HR,59.04,Not Placed,,,
+34,M,88.29,Central,74.13,Others,Commerce,69.46,Sci&Tech,No,58.15,Mkt&HR,51.14,Placed,416000.0,Product-based,HR / Operations
+35,M,54.13,Central,64.24,Central,Commerce,72.82,Sci&Tech,Yes,88.24,Mkt&Fin,58.38,Placed,376000.0,Startup,Data / Analytics
+36,M,56.03,Others,58.82,Others,Science,74.69,Comm&Mgmt,Yes,62.51,Mkt&Fin,55.44,Placed,335000.0,MNC / Service-based,HR / Operations
+37,M,85.37,Others,72.03,Central,Commerce,73.91,Comm&Mgmt,No,57.37,Mkt&HR,53.32,Placed,303000.0,Product-based,HR / Operations
+38,M,90.0,Central,68.07,Others,Science,70.3,Sci&Tech,No,61.82,Mkt&HR,72.33,Placed,325000.0,Product-based,QA / Testing
+39,M,55.28,Central,50.07,Central,Science,70.19,Comm&Mgmt,No,90.42,Mkt&HR,63.64,Not Placed,,,
+40,F,63.32,Others,65.25,Central,Science,69.64,Comm&Mgmt,No,65.85,Mkt&Fin,64.28,Placed,367000.0,MNC / Service-based,Marketing / Sales
+41,M,70.42,Others,68.88,Central,Commerce,58.32,Comm&Mgmt,No,82.93,Mkt&Fin,60.15,Placed,200000.0,MNC / Service-based,QA / Testing
+42,F,84.29,Others,56.1,Others,Commerce,70.91,Sci&Tech,No,91.11,Mkt&HR,60.96,Placed,365000.0,Product-based,Development
+43,F,57.13,Central,68.09,Central,Commerce,56.51,Comm&Mgmt,Yes,53.73,Mkt&HR,67.79,Placed,397000.0,Startup,HR / Operations
+44,M,64.55,Others,50.0,Others,Science,60.44,Sci&Tech,Yes,86.72,Mkt&Fin,61.81,Placed,309000.0,Startup,Data / Analytics
+45,F,74.77,Central,80.7,Others,Science,75.12,Comm&Mgmt,No,64.77,Mkt&HR,65.18,Placed,274000.0,Product-based,QA / Testing
+46,F,71.35,Others,79.73,Others,Science,71.88,Sci&Tech,No,60.4,Mkt&HR,60.82,Not Placed,,,
+47,M,63.24,Central,63.22,Others,Commerce,76.41,Comm&Mgmt,No,83.07,Mkt&Fin,59.95,Placed,200000.0,Product-based,Data / Analytics
+48,M,65.66,Central,70.0,Central,Commerce,64.1,Comm&Mgmt,No,93.67,Mkt&HR,53.56,Placed,317000.0,MNC / Service-based,QA / Testing
+49,F,53.25,Central,39.49,Others,Commerce,57.93,Comm&Mgmt,No,64.16,Mkt&Fin,51.0,Placed,280000.0,Startup,QA / Testing
+50,M,64.62,Others,53.28,Others,Science,64.32,Comm&Mgmt,Yes,77.3,Mkt&Fin,60.43,Placed,285000.0,Startup,Marketing / Sales
+51,M,64.34,Others,62.77,Central,Science,66.71,Comm&Mgmt,No,63.91,Mkt&Fin,62.34,Not Placed,,,
+52,M,69.32,Central,54.21,Central,Commerce,66.55,Comm&Mgmt,Yes,76.61,Mkt&HR,54.28,Placed,283000.0,Startup,HR / Operations
+53,F,61.45,Others,73.86,Others,Arts,73.94,Comm&Mgmt,No,79.85,Mkt&HR,61.79,Placed,200000.0,MNC / Service-based,HR / Operations
+54,F,71.72,Central,87.97,Central,Commerce,63.47,Comm&Mgmt,No,79.3,Mkt&HR,62.32,Placed,277000.0,Startup,Finance / Consulting
+55,F,77.13,Central,53.06,Others,Science,68.46,Others,Yes,79.93,Mkt&HR,51.0,Placed,296000.0,Startup,QA / Testing
+56,F,68.55,Central,56.79,Central,Commerce,59.08,Comm&Mgmt,No,56.48,Mkt&Fin,56.51,Placed,300000.0,MNC / Service-based,Finance / Consulting
+57,M,70.52,Others,68.59,Central,Commerce,69.15,Sci&Tech,Yes,83.29,Mkt&Fin,64.44,Placed,305000.0,Product-based,Development
+58,M,67.53,Central,83.72,Others,Science,66.02,Others,Yes,82.39,Mkt&Fin,64.32,Placed,384000.0,Startup,Finance / Consulting
+59,M,67.0,Others,52.55,Central,Commerce,60.75,Comm&Mgmt,Yes,82.76,Mkt&HR,55.08,Placed,200000.0,Startup,Marketing / Sales
+60,M,59.78,Central,68.74,Others,Commerce,64.35,Sci&Tech,Yes,53.56,Mkt&HR,62.95,Placed,306000.0,Startup,Development
+61,F,70.16,Central,86.03,Others,Commerce,64.71,Sci&Tech,No,71.45,Mkt&HR,68.13,Placed,406000.0,MNC / Service-based,HR / Operations
+62,M,66.03,Central,47.83,Central,Commerce,64.11,Sci&Tech,No,69.63,Mkt&Fin,66.66,Not Placed,,,
+63,M,87.93,Others,51.91,Central,Science,78.4,Comm&Mgmt,No,54.16,Mkt&Fin,61.43,Placed,306000.0,Product-based,Finance / Consulting
+64,F,82.73,Central,61.34,Others,Science,65.31,Comm&Mgmt,No,60.67,Mkt&Fin,59.19,Placed,237000.0,MNC / Service-based,Finance / Consulting
+65,M,70.86,Others,60.27,Others,Science,64.29,Comm&Mgmt,Yes,71.17,Mkt&Fin,58.22,Placed,257000.0,MNC / Service-based,Marketing / Sales
+66,M,59.37,Others,74.94,Central,Commerce,51.32,Comm&Mgmt,Yes,85.66,Mkt&Fin,64.81,Not Placed,,,
+67,M,55.88,Central,68.66,Others,Science,59.74,Others,No,61.38,Mkt&HR,63.17,Not Placed,,,
+68,M,78.91,Others,46.48,Central,Commerce,64.16,Others,Yes,89.83,Mkt&HR,65.78,Placed,456000.0,MNC / Service-based,Development
+69,M,69.63,Others,71.67,Central,Commerce,61.2,Comm&Mgmt,No,76.2,Mkt&Fin,62.79,Placed,200000.0,Startup,Finance / Consulting
+70,M,71.8,Central,59.65,Others,Commerce,75.67,Sci&Tech,Yes,86.5,Mkt&Fin,66.91,Placed,200000.0,Product-based,Development
+71,M,49.55,Central,80.02,Central,Arts,64.85,Comm&Mgmt,No,72.68,Mkt&HR,62.57,Placed,200000.0,Startup,Marketing / Sales
+72,M,76.27,Central,59.1,Others,Science,75.02,Sci&Tech,No,73.96,Mkt&Fin,66.71,Placed,445000.0,Product-based,Data / Analytics
+73,F,71.54,Others,59.0,Others,Science,66.43,Comm&Mgmt,Yes,79.75,Mkt&Fin,67.22,Placed,248000.0,Product-based,Finance / Consulting
+74,M,55.9,Central,71.95,Others,Science,66.26,Others,Yes,94.54,Mkt&HR,57.17,Placed,288000.0,Startup,Finance / Consulting
+75,M,62.28,Others,74.39,Others,Commerce,65.38,Sci&Tech,No,73.61,Mkt&HR,51.15,Placed,254000.0,MNC / Service-based,HR / Operations
+76,M,69.64,Others,70.93,Central,Science,66.03,Comm&Mgmt,Yes,75.38,Mkt&HR,71.26,Placed,205000.0,MNC / Service-based,HR / Operations
+77,M,67.52,Others,47.46,Central,Science,78.03,Comm&Mgmt,No,78.9,Mkt&Fin,63.54,Placed,269000.0,Product-based,QA / Testing
+78,F,64.08,Central,71.92,Others,Commerce,50.0,Sci&Tech,No,85.4,Mkt&HR,51.71,Not Placed,,,
+79,M,65.97,Others,54.62,Others,Commerce,51.99,Comm&Mgmt,Yes,53.45,Mkt&Fin,57.72,Placed,415000.0,Startup,Finance / Consulting
+80,F,64.48,Central,68.59,Central,Commerce,62.2,Comm&Mgmt,No,74.75,Mkt&Fin,66.63,Placed,213000.0,MNC / Service-based,Finance / Consulting
+81,F,68.53,Central,50.34,Others,Arts,66.1,Sci&Tech,No,73.12,Mkt&HR,60.32,Placed,348000.0,Startup,QA / Testing
+82,M,81.71,Central,70.91,Central,Commerce,70.83,Sci&Tech,No,94.24,Mkt&HR,58.93,Placed,215000.0,Product-based,Development
+83,F,41.33,Central,57.13,Others,Arts,69.31,Comm&Mgmt,No,73.69,Mkt&Fin,70.41,Not Placed,,,
+84,M,64.63,Central,51.89,Central,Commerce,63.31,Comm&Mgmt,Yes,72.48,Mkt&HR,55.72,Not Placed,,,
+85,M,68.77,Central,73.85,Others,Science,73.13,Comm&Mgmt,Yes,96.19,Mkt&Fin,57.21,Placed,394000.0,Product-based,Marketing / Sales
+86,M,69.96,Central,68.66,Central,Commerce,73.21,Others,No,71.63,Mkt&Fin,63.27,Placed,384000.0,MNC / Service-based,Marketing / Sales
+87,F,63.28,Central,59.25,Central,Commerce,67.29,Comm&Mgmt,No,58.68,Mkt&Fin,64.34,Placed,248000.0,Startup,HR / Operations
+88,M,49.43,Others,81.96,Others,Commerce,72.74,Comm&Mgmt,Yes,60.41,Mkt&HR,64.98,Not Placed,,,
+89,M,70.28,Central,61.15,Central,Commerce,67.91,Comm&Mgmt,Yes,54.57,Mkt&HR,67.47,Placed,357000.0,Product-based,Marketing / Sales
+90,M,84.27,Others,66.35,Central,Science,62.07,Others,No,50.03,Mkt&Fin,63.19,Placed,325000.0,Startup,Marketing / Sales
+91,M,51.66,Others,68.96,Others,Commerce,70.88,Comm&Mgmt,No,70.73,Mkt&Fin,64.94,Not Placed,,,
+92,F,75.64,Others,59.18,Central,Science,66.77,Sci&Tech,Yes,86.92,Mkt&Fin,60.44,Not Placed,,,
+93,M,63.71,Others,71.18,Central,Commerce,66.01,Sci&Tech,No,85.21,Mkt&Fin,62.38,Placed,300000.0,Startup,Development
+94,M,66.39,Others,60.13,Central,Commerce,76.31,Sci&Tech,No,51.54,Mkt&Fin,62.65,Placed,387000.0,Product-based,Finance / Consulting
+95,M,56.47,Others,61.47,Others,Science,50.0,Others,No,77.36,Mkt&Fin,63.29,Not Placed,,,
+96,M,63.66,Others,80.99,Others,Commerce,56.08,Sci&Tech,Yes,57.41,Mkt&HR,66.64,Placed,347000.0,Startup,QA / Testing
+97,M,80.0,Others,54.55,Others,Arts,57.69,Others,Yes,95.17,Mkt&Fin,65.33,Placed,320000.0,Product-based,Finance / Consulting
+98,M,72.83,Central,39.46,Central,Science,63.46,Comm&Mgmt,No,58.03,Mkt&Fin,62.27,Placed,358000.0,MNC / Service-based,Finance / Consulting
+99,M,84.32,Central,83.72,Central,Science,64.22,Sci&Tech,No,80.08,Mkt&HR,57.15,Placed,368000.0,MNC / Service-based,Development
+100,F,78.77,Others,94.04,Central,Commerce,55.45,Comm&Mgmt,No,65.66,Mkt&Fin,62.41,Placed,227000.0,Product-based,Finance / Consulting
+101,F,71.39,Central,61.54,Others,Commerce,59.1,Comm&Mgmt,No,80.79,Mkt&Fin,61.83,Placed,200000.0,MNC / Service-based,Finance / Consulting
+102,F,84.44,Others,44.69,Central,Arts,59.97,Sci&Tech,No,69.79,Mkt&Fin,63.16,Placed,242000.0,Product-based,Data / Analytics
+103,M,71.39,Central,62.58,Central,Commerce,83.2,Others,No,86.46,Mkt&Fin,75.24,Placed,370000.0,Product-based,Finance / Consulting
+104,F,75.28,Central,62.85,Others,Commerce,78.61,Sci&Tech,No,61.07,Mkt&Fin,58.86,Not Placed,,,
+105,F,64.03,Others,63.91,Others,Commerce,63.12,Comm&Mgmt,No,93.48,Mkt&HR,64.53,Placed,228000.0,Product-based,Marketing / Sales
+106,F,67.67,Others,53.75,Others,Science,63.45,Comm&Mgmt,No,74.01,Mkt&Fin,68.41,Placed,200000.0,MNC / Service-based,Development
+107,M,60.03,Others,72.38,Central,Science,57.96,Comm&Mgmt,Yes,86.29,Mkt&HR,62.59,Placed,448000.0,MNC / Service-based,Finance / Consulting
+108,M,76.9,Central,71.77,Others,Science,52.64,Comm&Mgmt,No,90.79,Mkt&HR,76.03,Placed,364000.0,Product-based,Development
+109,M,55.22,Others,49.56,Others,Science,65.18,Comm&Mgmt,No,97.94,Mkt&Fin,59.73,Placed,359000.0,Product-based,HR / Operations
+110,F,74.82,Others,73.69,Central,Commerce,59.02,Comm&Mgmt,Yes,60.75,Mkt&Fin,63.94,Placed,377000.0,Startup,Finance / Consulting
+111,M,65.09,Others,88.58,Others,Arts,65.41,Comm&Mgmt,No,63.77,Mkt&Fin,57.21,Placed,342000.0,MNC / Service-based,Finance / Consulting
+112,M,78.71,Others,67.89,Others,Commerce,54.8,Sci&Tech,Yes,62.02,Mkt&Fin,59.89,Placed,268000.0,Startup,QA / Testing
+113,M,74.51,Others,62.29,Central,Science,60.67,Comm&Mgmt,Yes,62.62,Mkt&HR,63.49,Placed,275000.0,Startup,Data / Analytics
+114,M,85.21,Others,64.44,Others,Commerce,67.04,Others,No,77.96,Mkt&HR,67.08,Placed,252000.0,MNC / Service-based,Marketing / Sales
+115,M,74.31,Central,72.77,Others,Arts,68.56,Sci&Tech,Yes,97.69,Mkt&Fin,63.91,Placed,527000.0,Product-based,Data / Analytics
+116,F,51.28,Others,46.96,Others,Commerce,68.92,Comm&Mgmt,No,97.53,Mkt&Fin,69.55,Not Placed,,,
+117,F,66.33,Others,67.81,Others,Commerce,56.76,Comm&Mgmt,No,75.29,Mkt&Fin,61.43,Not Placed,,,
+118,F,55.28,Others,61.7,Others,Commerce,71.98,Comm&Mgmt,No,80.67,Mkt&HR,60.01,Placed,332000.0,Startup,QA / Testing
+119,M,61.82,Others,86.33,Others,Commerce,60.4,Others,Yes,91.28,Mkt&HR,78.0,Placed,200000.0,Startup,HR / Operations
+120,M,82.11,Others,64.08,Central,Commerce,70.43,Comm&Mgmt,Yes,94.78,Mkt&Fin,64.37,Placed,425000.0,Product-based,Finance / Consulting
+121,M,73.38,Central,84.35,Others,Science,65.93,Comm&Mgmt,Yes,59.79,Mkt&Fin,57.68,Placed,231000.0,Startup,Development
+122,M,60.01,Others,53.86,Others,Commerce,56.37,Others,Yes,75.37,Mkt&Fin,57.83,Placed,335000.0,MNC / Service-based,Development
+123,M,56.86,Central,72.46,Others,Arts,63.79,Others,No,89.98,Mkt&Fin,56.34,Placed,386000.0,MNC / Service-based,Data / Analytics
+124,M,67.33,Central,69.51,Central,Commerce,68.56,Comm&Mgmt,No,64.55,Mkt&Fin,67.62,Placed,325000.0,MNC / Service-based,Finance / Consulting
+125,M,54.83,Others,56.44,Central,Science,70.29,Comm&Mgmt,Yes,71.11,Mkt&Fin,59.81,Not Placed,,,
+126,M,60.29,Others,67.95,Others,Commerce,65.01,Comm&Mgmt,No,97.31,Mkt&Fin,62.76,Placed,291000.0,MNC / Service-based,Finance / Consulting
+127,M,70.12,Central,79.34,Others,Science,76.72,Comm&Mgmt,No,97.28,Mkt&Fin,61.62,Placed,285000.0,Product-based,Finance / Consulting
+128,M,78.55,Central,62.44,Others,Science,73.05,Comm&Mgmt,Yes,93.49,Mkt&Fin,66.39,Placed,238000.0,MNC / Service-based,Marketing / Sales
+129,M,73.09,Central,47.39,Central,Commerce,64.2,Sci&Tech,Yes,88.33,Mkt&HR,56.92,Placed,250000.0,Startup,QA / Testing
+130,M,44.09,Central,65.81,Central,Arts,71.25,Sci&Tech,No,62.92,Mkt&HR,55.55,Not Placed,,,
+131,M,70.04,Central,56.07,Others,Commerce,79.54,Comm&Mgmt,No,65.4,Mkt&Fin,63.35,Placed,280000.0,Product-based,Finance / Consulting
+132,F,67.72,Central,62.23,Central,Commerce,79.72,Sci&Tech,Yes,76.27,Mkt&Fin,65.61,Placed,219000.0,Product-based,Development
+133,M,71.14,Others,65.1,Others,Science,57.4,Comm&Mgmt,No,76.92,Mkt&HR,64.0,Not Placed,,,
+134,M,83.16,Others,47.24,Central,Science,59.51,Sci&Tech,No,74.26,Mkt&HR,57.14,Placed,389000.0,Product-based,Development
+135,M,46.37,Others,48.23,Central,Commerce,76.39,Sci&Tech,No,80.56,Mkt&Fin,66.06,Not Placed,,,
+136,M,61.09,Central,71.3,Others,Commerce,58.59,Sci&Tech,Yes,69.6,Mkt&HR,57.54,Not Placed,,,
+137,F,72.91,Central,60.25,Central,Science,56.74,Others,Yes,85.96,Mkt&Fin,58.87,Placed,267000.0,Startup,Finance / Consulting
+138,M,51.18,Central,38.0,Others,Science,62.6,Comm&Mgmt,No,66.01,Mkt&Fin,56.34,Not Placed,,,
+139,F,81.76,Others,74.63,Others,Arts,68.94,Comm&Mgmt,Yes,65.87,Mkt&HR,69.81,Placed,232000.0,Product-based,Development
+140,M,70.68,Central,69.0,Others,Science,65.28,Comm&Mgmt,No,56.11,Mkt&HR,65.8,Placed,267000.0,MNC / Service-based,Marketing / Sales
+141,M,75.47,Central,58.15,Central,Science,61.45,Comm&Mgmt,No,59.06,Mkt&HR,65.63,Placed,377000.0,MNC / Service-based,HR / Operations
+142,M,61.29,Central,51.51,Central,Commerce,61.28,Others,Yes,90.83,Mkt&Fin,69.48,Not Placed,,,
+143,F,75.14,Others,75.19,Others,Arts,61.01,Comm&Mgmt,No,71.42,Mkt&HR,78.0,Not Placed,,,
+144,M,77.68,Central,69.84,Central,Commerce,59.84,Sci&Tech,No,60.94,Mkt&Fin,51.74,Placed,213000.0,Startup,QA / Testing
+145,M,69.33,Central,92.21,Central,Science,81.97,Comm&Mgmt,No,86.45,Mkt&HR,57.57,Placed,300000.0,Product-based,HR / Operations
+146,M,69.34,Others,70.62,Central,Commerce,68.08,Comm&Mgmt,No,76.59,Mkt&Fin,58.3,Placed,445000.0,MNC / Service-based,Finance / Consulting
+147,M,69.7,Others,70.26,Others,Science,72.21,Comm&Mgmt,No,51.02,Mkt&Fin,56.9,Placed,200000.0,Startup,QA / Testing
+148,M,58.37,Central,64.16,Central,Science,62.58,Sci&Tech,No,65.19,Mkt&HR,55.53,Not Placed,,,
+149,M,65.52,Central,74.98,Central,Science,64.7,Sci&Tech,No,58.5,Mkt&HR,60.2,Placed,200000.0,Startup,QA / Testing
+150,M,65.47,Others,72.88,Others,Science,61.01,Comm&Mgmt,No,81.48,Mkt&HR,54.7,Placed,233000.0,Startup,QA / Testing
+151,F,70.83,Others,79.77,Central,Commerce,50.0,Comm&Mgmt,No,63.2,Mkt&Fin,64.01,Placed,257000.0,Startup,HR / Operations
+152,F,77.0,Others,60.27,Others,Science,56.35,Sci&Tech,Yes,53.12,Mkt&Fin,62.31,Placed,252000.0,Startup,Marketing / Sales
+153,M,56.41,Central,61.21,Others,Commerce,53.33,Comm&Mgmt,Yes,52.64,Mkt&HR,64.89,Not Placed,,,
+154,M,65.75,Central,60.73,Others,Commerce,50.25,Others,Yes,77.92,Mkt&HR,65.05,Placed,291000.0,Product-based,HR / Operations
+155,M,81.81,Others,74.7,Others,Commerce,57.63,Comm&Mgmt,No,51.04,Mkt&Fin,65.62,Placed,242000.0,Startup,Finance / Consulting
+156,F,59.56,Central,82.48,Central,Commerce,75.27,Comm&Mgmt,No,90.74,Mkt&HR,59.76,Placed,200000.0,MNC / Service-based,Development
+157,M,58.78,Central,60.95,Central,Commerce,65.69,Comm&Mgmt,No,57.46,Mkt&HR,74.73,Not Placed,,,
+158,F,69.02,Others,61.33,Central,Science,75.03,Comm&Mgmt,No,79.12,Mkt&Fin,63.41,Placed,358000.0,Product-based,Data / Analytics
+159,F,75.44,Others,69.45,Central,Science,68.88,Comm&Mgmt,No,71.35,Mkt&HR,51.0,Not Placed,,,
+160,F,67.11,Central,63.3,Others,Science,71.48,Comm&Mgmt,No,71.26,Mkt&HR,55.99,Placed,200000.0,Product-based,Finance / Consulting
+161,M,80.29,Others,76.47,Others,Commerce,59.69,Others,Yes,53.45,Mkt&HR,51.56,Placed,317000.0,Startup,Data / Analytics
+162,F,75.57,Central,41.23,Others,Commerce,69.67,Comm&Mgmt,No,88.53,Mkt&HR,62.1,Placed,351000.0,Product-based,HR / Operations
+163,M,75.42,Others,56.91,Others,Commerce,71.1,Comm&Mgmt,No,92.87,Mkt&Fin,61.27,Placed,200000.0,Product-based,Marketing / Sales
+164,M,72.54,Others,57.39,Others,Science,61.96,Comm&Mgmt,No,50.53,Mkt&HR,59.19,Placed,291000.0,MNC / Service-based,HR / Operations
+165,M,90.0,Central,40.48,Central,Science,69.92,Comm&Mgmt,Yes,58.57,Mkt&HR,74.07,Placed,280000.0,Product-based,Marketing / Sales
+166,M,64.95,Others,55.4,Central,Commerce,69.96,Sci&Tech,No,93.39,Mkt&HR,65.29,Placed,456000.0,Product-based,Development
+167,F,46.96,Central,55.93,Others,Science,62.15,Comm&Mgmt,No,76.38,Mkt&HR,66.36,Not Placed,,,
+168,F,83.04,Others,63.79,Central,Commerce,58.14,Sci&Tech,No,57.2,Mkt&Fin,56.41,Placed,200000.0,MNC / Service-based,Development
+169,M,62.42,Central,78.24,Others,Commerce,57.71,Comm&Mgmt,No,59.73,Mkt&Fin,56.01,Not Placed,,,
+170,F,68.08,Central,63.3,Others,Commerce,66.61,Others,No,81.68,Mkt&Fin,62.22,Not Placed,,,
+171,M,80.1,Others,54.66,Others,Commerce,68.29,Comm&Mgmt,No,84.79,Mkt&HR,63.04,Placed,378000.0,Product-based,Marketing / Sales
+172,M,50.98,Others,65.37,Others,Science,60.45,Sci&Tech,No,78.77,Mkt&HR,51.0,Not Placed,,,
+173,M,54.48,Central,77.54,Others,Science,66.19,Comm&Mgmt,No,95.75,Mkt&HR,60.92,Placed,200000.0,MNC / Service-based,HR / Operations
+174,F,50.99,Others,55.26,Others,Commerce,69.99,Comm&Mgmt,No,73.72,Mkt&Fin,62.08,Not Placed,,,
+175,M,59.06,Others,55.98,Others,Science,70.33,Sci&Tech,Yes,64.41,Mkt&HR,60.71,Placed,280000.0,Startup,Development
+176,M,71.4,Central,72.14,Central,Science,76.86,Sci&Tech,No,72.91,Mkt&Fin,57.12,Placed,340000.0,MNC / Service-based,Marketing / Sales
+177,M,72.24,Others,63.56,Central,Arts,74.94,Sci&Tech,No,67.26,Mkt&Fin,58.76,Placed,311000.0,MNC / Service-based,Development
+178,F,69.76,Others,73.12,Others,Science,58.99,Comm&Mgmt,Yes,60.77,Mkt&HR,60.94,Placed,398000.0,MNC / Service-based,QA / Testing
+179,F,52.87,Central,65.85,Others,Commerce,77.79,Sci&Tech,No,52.21,Mkt&Fin,62.54,Placed,297000.0,Startup,Development
+180,F,43.9,Central,73.72,Others,Science,62.28,Sci&Tech,No,66.91,Mkt&Fin,65.63,Not Placed,,,
+181,F,67.54,Others,54.61,Others,Commerce,73.31,Sci&Tech,No,84.15,Mkt&Fin,68.49,Placed,389000.0,Product-based,Marketing / Sales
+182,F,62.28,Central,65.87,Others,Arts,66.48,Comm&Mgmt,No,50.89,Mkt&Fin,60.23,Not Placed,,,
+183,M,71.59,Others,63.68,Others,Commerce,63.11,Sci&Tech,Yes,71.08,Mkt&Fin,59.26,Not Placed,,,
+184,M,74.02,Others,52.63,Others,Science,53.35,Sci&Tech,No,80.91,Mkt&HR,64.63,Placed,230000.0,Product-based,Development
+185,F,68.38,Central,48.8,Central,Commerce,64.8,Others,Yes,79.3,Mkt&HR,65.67,Not Placed,,,
+186,F,74.6,Central,73.54,Central,Commerce,55.08,Comm&Mgmt,No,87.28,Mkt&Fin,59.39,Not Placed,,,
+187,M,69.29,Others,62.14,Central,Science,72.77,Comm&Mgmt,No,88.9,Mkt&Fin,66.74,Placed,234000.0,Product-based,Finance / Consulting
+188,M,72.3,Central,54.75,Central,Science,76.62,Sci&Tech,No,84.16,Mkt&Fin,67.88,Placed,361000.0,Product-based,Data / Analytics
+189,F,59.95,Central,64.94,Others,Commerce,60.42,Comm&Mgmt,Yes,54.93,Mkt&Fin,69.75,Not Placed,,,
+190,M,65.2,Others,78.41,Central,Arts,68.11,Sci&Tech,Yes,72.8,Mkt&HR,72.67,Placed,276000.0,MNC / Service-based,Data / Analytics
+191,F,68.97,Others,40.91,Central,Science,60.92,Comm&Mgmt,No,78.96,Mkt&Fin,56.8,Placed,419000.0,Startup,Finance / Consulting
+192,M,75.21,Others,49.54,Central,Commerce,61.6,Comm&Mgmt,No,61.79,Mkt&Fin,62.08,Not Placed,,,
+193,M,63.06,Others,55.85,Others,Science,71.42,Sci&Tech,No,52.04,Mkt&Fin,62.07,Placed,312000.0,Startup,QA / Testing
+194,F,72.21,Others,82.07,Others,Commerce,65.73,Comm&Mgmt,Yes,60.73,Mkt&Fin,61.41,Placed,216000.0,MNC / Service-based,HR / Operations
+195,M,64.34,Central,69.11,Central,Science,78.18,Comm&Mgmt,Yes,71.83,Mkt&Fin,58.1,Placed,432000.0,Startup,Data / Analytics
+196,M,65.82,Others,74.44,Others,Commerce,62.62,Sci&Tech,No,69.87,Mkt&Fin,53.09,Not Placed,,,
+197,M,75.3,Others,53.46,Others,Commerce,73.0,Sci&Tech,Yes,58.48,Mkt&HR,62.56,Placed,301000.0,Product-based,QA / Testing
+198,F,47.07,Others,53.69,Others,Science,66.68,Sci&Tech,No,89.57,Mkt&HR,57.39,Not Placed,,,
+199,M,54.04,Others,70.93,Others,Arts,71.57,Comm&Mgmt,No,94.43,Mkt&HR,62.52,Not Placed,,,
+200,M,52.18,Central,66.64,Others,Science,62.87,Comm&Mgmt,Yes,59.66,Mkt&Fin,57.24,Placed,200000.0,Startup,Finance / Consulting
+201,F,43.66,Others,72.04,Central,Arts,65.65,Others,No,94.62,Mkt&HR,55.4,Placed,347000.0,MNC / Service-based,Data / Analytics
+202,F,60.22,Central,63.94,Others,Science,65.19,Comm&Mgmt,Yes,50.86,Mkt&HR,63.41,Placed,219000.0,Startup,HR / Operations
+203,M,74.49,Others,69.06,Central,Science,60.15,Comm&Mgmt,No,94.4,Mkt&Fin,62.91,Not Placed,,,
+204,M,64.15,Central,67.74,Central,Science,70.63,Comm&Mgmt,No,95.69,Mkt&Fin,65.48,Placed,200000.0,Product-based,Finance / Consulting
+205,M,68.98,Central,74.56,Others,Commerce,70.55,Comm&Mgmt,No,50.58,Mkt&HR,75.12,Placed,200000.0,Startup,HR / Operations
+206,M,77.89,Central,74.88,Others,Commerce,70.15,Sci&Tech,Yes,86.62,Mkt&Fin,63.66,Placed,336000.0,Product-based,Development
+207,M,80.28,Others,48.18,Others,Commerce,76.76,Sci&Tech,No,96.57,Mkt&Fin,64.91,Placed,428000.0,Product-based,Development
+208,F,66.31,Others,41.28,Central,Science,76.15,Sci&Tech,No,93.48,Mkt&HR,55.53,Placed,296000.0,Product-based,Data / Analytics
+209,M,80.54,Central,77.02,Central,Commerce,63.38,Comm&Mgmt,Yes,96.59,Mkt&HR,54.28,Placed,342000.0,Startup,Marketing / Sales
+210,M,67.92,Central,79.06,Central,Commerce,68.61,Comm&Mgmt,Yes,76.42,Mkt&HR,71.5,Not Placed,,,
+211,F,58.63,Central,54.77,Others,Science,61.63,Comm&Mgmt,Yes,53.75,Mkt&HR,56.46,Placed,229000.0,Startup,Marketing / Sales
+212,M,61.06,Central,45.54,Others,Commerce,66.16,Comm&Mgmt,No,90.79,Mkt&HR,55.74,Not Placed,,,
+213,M,52.19,Others,67.09,Others,Commerce,61.8,Comm&Mgmt,No,79.46,Mkt&HR,61.77,Not Placed,,,
+214,F,58.12,Central,76.24,Others,Science,77.34,Comm&Mgmt,No,79.51,Mkt&Fin,61.46,Placed,301000.0,MNC / Service-based,Finance / Consulting
+215,F,63.42,Central,85.77,Central,Science,68.55,Comm&Mgmt,No,70.03,Mkt&HR,56.58,Placed,200000.0,Product-based,Marketing / Sales

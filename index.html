@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Placement Intelligence Dashboard</title>
+<style>
+:root{--bg:#F8FAFC;--card:#fff;--text:#1E293B;--muted:#64748B;--line:#E2E8F0;--accent:#4F46E5}
+:root[data-theme=dark]{--bg:#0F172A;--card:#1E293B;--text:#F1F5F9;--muted:#94A3B8;--line:#334155;--accent:#818CF8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}
+.hero{background:linear-gradient(135deg,#4F46E5,#3B82F6);color:#fff;border-radius:15px;padding:28px;text-align:center;position:relative}
+.hero h1{margin:0 0 6px;font-size:2rem}.hero p{margin:0;opacity:.9}
+#theme{position:absolute;right:14px;top:14px;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+h2{border-left:5px solid var(--accent);padding-left:10px;font-size:1.25rem;margin:26px 0 0}
+h3{margin:0 0 10px}table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+.bar{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:.88rem}.bar span:first-child{width:150px;flex:none}
+.bar i{display:block;height:14px;background:var(--accent);border-radius:4px}
+label{display:block;font-size:.85rem;color:var(--muted);margin:8px 0 3px}
+input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+button.go{width:100%;margin-top:16px;padding:12px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-size:1rem;cursor:pointer}
+.ok{border-left:5px solid #16A34A}.bad{border-left:5px solid #DC2626}.muted{color:var(--muted);font-size:.85rem}
+</style></head><body><div class="wrap">
+<div class="hero"><button id="theme">🌓 Theme</button><h1>🎓 Campus Placement Intelligence</h1>
+<p>Placement prediction · company type · job role · recovery roadmap</p></div>
+
+<h2>📊 Benchmarks &amp; Explainability</h2>
+<div class="grid"><div class="card"><h3>5-fold CV accuracy</h3><table id="bench"></table>
+<p class="muted" id="meta"></p></div>
+<div class="card"><h3>Top placement predictors (Random Forest)</h3><div id="imp"></div></div></div>
+
+<h2>🎯 Live Prediction</h2>
+<div class="card" style="margin-top:16px"><div class="grid" id="form"></div>
+<button class="go" id="run">🚀 Evaluate &amp; Generate Roadmap</button></div>
+<div class="grid" id="out"></div>
+<p class="muted">Browser predictions use Logistic Regression models exported by train.py. Combined matches = company-type probability × role probability.</p>
+</div>
+<script src="dashboard_data.js"></script>
+<script>
+const D=window.DASH,$=id=>document.getElementById(id);
+const labels={gender:"Gender",ssc_p:"10th %",ssc_b:"10th Board",hsc_p:"12th %",hsc_b:"12th Board",hsc_s:"12th Stream",degree_p:"Degree %",degree_t:"Degree Field",workex:"Work Experience",etest_p:"Employability Test %",specialisation:"MBA Specialisation",mba_p:"MBA %"};
+const defs={ssc_p:75,hsc_p:70,degree_p:68,etest_p:72,mba_p:65,workex:"No"};
+$("theme").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==="dark"?"light":"dark"};
+$("bench").innerHTML="<tr><th>Target</th><th>Model</th><th>Acc.</th></tr>"+D.benchmarks.map(b=>`<tr><td>${b.target}</td><td>${b.model}</td><td>${b.cv_mean}%</td></tr>`).join("");
+$("meta").textContent=`${D.n_rows} students (${D.n_placed} placed). A model is only useful if it beats its baseline row.`;
+const mx=D.importance[0].value;
+$("imp").innerHTML=D.importance.map(i=>`<div class="bar"><span>${i.feature}</span><i style="width:${i.value/mx*50}%"></i><span>${(i.value*100).toFixed(1)}%</span></div>`).join("");
+$("form").innerHTML=Object.keys(labels).map(k=>{
+  const c=D.place.categorical[k];
+  const f=c?`<select id="${k}">${Object.keys(c).map(o=>`<option ${defs[k]===o?"selected":""}>${o}</option>`).join("")}</select>`
+          :`<input id="${k}" type="number" min="0" max="100" step="0.1" value="${defs[k]}">`;
+  return `<div><label>${labels[k]}</label>${f}</div>`}).join("");
+function probs(M,v){const z=M.intercept.slice();
+  M.numeric.forEach(n=>{const s=(v[n.name]-n.mean)/n.scale;n.coef.forEach((c,i)=>z[i]+=s*c)});
+  for(const c in M.categorical)M.categorical[c][v[c]].forEach((w,i)=>z[i]+=w);
+  if(z.length===1){const p=1/(1+Math.exp(-z[0]));return [1-p,p]}
+  const m=Math.max(...z),e=z.map(x=>Math.exp(x-m)),s=e.reduce((a,b)=>a+b);return e.map(x=>x/s)}
+const ranked=(M,v)=>probs(M,v).map((p,i)=>[M.classes[i],p]).sort((a,b)=>b[1]-a[1]);
+const bars=a=>a.map(([n,p])=>`<div class="bar"><span>${n}</span><i style="width:${p*50}%"></i><span>${(p*100).toFixed(1)}%</span></div>`).join("");
+$("run").onclick=()=>{
+  const v={};Object.keys(labels).forEach(k=>v[k]=D.place.categorical[k]?$(k).value:parseFloat($(k).value));
+  const p=probs(D.place,v)[1],placed=p>=0.5,ct=ranked(D.company,v),rl=ranked(D.role,v);
+  const combo=[];ct.forEach(([t,a])=>rl.forEach(([r,b])=>combo.push([t+" → "+r,a*b])));
+  combo.sort((a,b)=>b[1]-a[1]);
+  const note=placed?"":" (if placed)";
+  const plan=placed?"<p>Keep academic consistency, practise mock interviews and build project depth.</p>":
+  `<h3>🛠️ Recovery &amp; upskilling roadmap</h3><ol><li><b>Skills (0–3 months):</b> pick one stack and build 2–3 GitHub projects.</li>
+  <li><b>Alternate paths:</b> off-campus via Internshala, LinkedIn, Wellfound; open source or freelancing.</li>
+  <li><b>Higher studies / certs:</b> GATE, CAT, GRE; AWS, Azure or Google Data Analytics.</li>
+  <li><b>Aptitude &amp; soft skills:</b> 1 hour daily of reasoning, quant and mock interviews.</li></ol>`;
+  $("out").innerHTML=`<div class="card ${placed?"ok":"bad"}"><h3>${placed?"🎉 PLACED":"⚠️ NOT PLACED (at risk)"}</h3>
+  <p><b>${placed?"Placement probability":"Risk probability"}:</b> ${((placed?p:1-p)*100).toFixed(1)}%</p>
+  <h3>🏢 Company type${note}</h3>${bars(ct)}<h3 style="margin-top:14px">💼 Job role${note}</h3>${bars(rl)}</div>
+  <div class="card"><h3>🥇 Top combined matches</h3>${bars(combo.slice(0,3))}${plan}</div>`;
+};
+</script></body></html>
